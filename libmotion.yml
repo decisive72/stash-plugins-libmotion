@@ -1,0 +1,8 @@
+name: Library - Motion
+description: An open source animation library. See /plugin/libmotion/assets/LICENSE.md for license
+version: 6.5.1
+ui:
+  assets:
+    /: .
+  javascript:
+    - libmotion.js
